@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,35&height=180&section=header&text=Alex%20%7C%20Alecwce&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20TypeScript%20%C2%B7%20Cloudflare%20Edge%20%C2%B7%20AI%20Agents%20%26%20Rust%2FAndroid&descSize=16&descAlignY=68" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,35&height=180&section=header&text=Alex%20Lazo%20%7C%20Alecwce&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20TypeScript%20%C2%B7%20Cloudflare%20Edge%20%C2%B7%20AI%20Agents%20%26%20Rust%2FAndroid&descSize=16&descAlignY=68" width="100%" />
 
   <p align="center">
     <strong>📍 Junín, Perú 🇵🇪 · Construyendo plataformas web edge en Cloudflare, sistemas agénticos con IA y apps nativas ligeras.</strong>
@@ -8,6 +8,7 @@
   <p align="center">
     <a href="https://ryukami-ui.pages.dev"><img src="https://img.shields.io/badge/ryukami--ui-v2.4.0-E63946?style=for-the-badge&logo=astro&logoColor=white" alt="ryukami-ui" /></a>
     <a href="https://community.obsidian.md/plugins/git-facil"><img src="https://img.shields.io/badge/Obsidian_Plugin-GitFacil_v1.8.16-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="GitFacil" /></a>
+    <a href="https://github.com/Alecwce/chopux"><img src="https://img.shields.io/badge/Rust_%2B_Tauri-Chopux_v0.2.0-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Chopux" /></a>
     <a href="https://brujas-resto-bar.alexlazoas23.workers.dev"><img src="https://img.shields.io/badge/Cloudflare_Edge-BRUJAS_v3.6-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" /></a>
     <a href="https://github.com/Alecwce?tab=repositories"><img src="https://img.shields.io/github/followers/Alecwce?label=Followers&style=for-the-badge&color=4DA3FF" alt="Followers" /></a>
   </p>
@@ -57,6 +58,18 @@ Desarrollador Full-Stack enfocado en **arquitecturas serverless sobre Cloudflare
   </tr>
   <tr>
     <td width="50%">
+      <h3 align="center">🦀 <a href="https://github.com/Alecwce/chopux">Chopux (v0.2.0)</a></h3>
+      <p>Gestor nativo para Linux y CLI (<code>chopux-cli</code>) que unifica skills, rules y subagentes de IA entre Claude Code, Cursor, Codex y Antigravity con eventos <code>inotify</code> en tiempo real.</p>
+      <p><code>Rust</code> · <code>Tauri v2</code> · <code>React 19</code> · <code>inotify</code> · <a href="https://github.com/Alecwce/chopux"><strong>Ver Repo ↗</strong></a></p>
+    </td>
+    <td width="50%">
+      <h3 align="center">📚 <a href="https://github.com/Alecwce/mise-curso">Dev Env Pro (mise-curso)</a></h3>
+      <p>Plataforma interactiva gratuita en español (6 guías y 41 lecciones) para dominar <code>mise</code>, Zsh, Starship, Neovim, Docker, Termux y MCPs con simulador de terminal y Pagefind.</p>
+      <p><code>Astro 7</code> · <code>MDX</code> · <code>Biome</code> · <code>Cloudflare Pages</code> · <a href="https://mise-curso.pages.dev"><strong>Demo en Vivo ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
       <h3 align="center">🚀 <a href="https://github.com/Alecwce/PuntoNet-Desk">PuntoNet Service Desk</a></h3>
       <p>Mesa de Ayuda empresarial basada en estándares <strong>ITIL 4</strong>. Gestión de incidentes, SLA, autenticación JWT + 2FA, control RBAC, base de conocimiento y tests unitarios/E2E.</p>
       <p><code>TypeScript</code> · <code>React</code> · <code>Prisma</code> · <code>PostgreSQL</code> · <a href="https://punto-net-desk.vercel.app"><strong>Demo en Vivo ↗</strong></a></p>
@@ -67,19 +80,9 @@ Desarrollador Full-Stack enfocado en **arquitecturas serverless sobre Cloudflare
       <p><code>TypeScript</code> · <code>Baileys WS</code> · <code>Gemini</code> · <code>Vitest</code> · <a href="https://web-lyart-alpha-33.vercel.app"><strong>Landing en Vivo ↗</strong></a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">⚔️ <a href="https://github.com/Alecwce/el-gran-coliseo">El Gran Coliseo</a></h3>
-      <p>Plataforma competitiva y gestor de torneos para Dota 2 con generación dinámica de cuadros, construida con Next.js App Router, React 19 y Tailwind CSS v4.</p>
-      <p><code>Next.js</code> · <code>React 19</code> · <code>Tailwind v4</code> · <a href="https://el-gran-coliseo.netlify.app"><strong>Demo en Vivo ↗</strong></a></p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🧊 <a href="https://github.com/Alecwce/iceberg_app">Iceberg Prompts IA</a></h3>
-      <p>Aplicación web de aprendizaje profundo en 7 niveles cognitivos asistida por Google Gemini, enfocada en rendimiento (Lighthouse 100/100) y accesibilidad WCAG 2.2.</p>
-      <p><code>React 19</code> · <code>Vite</code> · <code>Vitest</code> · <code>Playwright</code> · <a href="https://iceberg-app-theta.vercel.app"><strong>Demo en Vivo ↗</strong></a></p>
-    </td>
-  </tr>
 </table>
+
+> **Más Open Source:** [El Gran Coliseo (Dota 2 · Next.js)](https://github.com/Alecwce/el-gran-coliseo) · [Iceberg Prompts IA (React 19 · Gemini)](https://github.com/Alecwce/iceberg_app) · [La Leña Pollería (Astro 7 · GSAP)](https://github.com/Alecwce/lena-polleria)
 
 ---
 
@@ -88,7 +91,6 @@ Desarrollador Full-Stack enfocado en **arquitecturas serverless sobre Cloudflare
 | Sistema | Arquitectura y Alcance Real | Acceso |
 | :--- | :--- | :---: |
 | **🌙 BRUJAS Resto Bar & Club (`v3.6`)** | Plataforma PWA/POS *white-label* en **Cloudflare Workers + D1 + Hono + React 19 + Drizzle**: 29 mesas (Pisos 6–7), carta QR (143 ítems), `/dj`, `/cocina` KDS, `/admin`, ruleta, bot WhatsApp y 38 tests Vitest. | [Ver en Vivo ↗](https://brujas-resto-bar.alexlazoas23.workers.dev) |
-| **📚 Dev Env Pro (`mise-curso`)** | Plataforma interactiva en español para dominar herramientas modernas de terminal (`mise`, Biome, pnpm) con terminal simulada y Playwright. | [Ver en Vivo ↗](https://mise-curso.pages.dev) |
 | **📱 Ryukami Tahoe Launcher** | Launcher Android nativo (`CATEGORY_HOME`) en **Kotlin + Jetpack Compose** con estética Liquid Glass, Clean Architecture / MVI y pipeline de assets headless. | *Repo privado* |
 
 ---
@@ -103,5 +105,5 @@ Desarrollador Full-Stack enfocado en **arquitecturas serverless sobre Cloudflare
 
 <div align="center">
   <p><em>“Construir software no se trata solo de escribir código, sino de resolver problemas reales con elegancia, rendimiento y resiliencia.”</em></p>
-  <p>© 2026 Alex (Alecwce) · Junín, Perú 🇵🇪</p>
+  <p>© 2026 Alex Lazo (@Alecwce) · Junín, Perú 🇵🇪</p>
 </div>
