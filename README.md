@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,35&height=180&section=header&text=Alex%20Lazo%20%7C%20Alecwce&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20TypeScript%20%C2%B7%20Cloudflare%20Edge%20%C2%B7%20AI%20Agents%20%26%20Rust%2FAndroid&descSize=16&descAlignY=68" width="100%" />
+  <img src="https://raw.githubusercontent.com/Alecwce/Alecwce/main/assets/header.svg" width="100%" alt="Alex Lazo | Alecwce — Full-Stack TypeScript · Cloudflare Edge · AI Agents · Rust" />
 
   <p align="center">
     <strong>📍 Junín, Perú 🇵🇪 · Construyendo plataformas web edge en Cloudflare, sistemas agénticos con IA y apps nativas ligeras.</strong>
